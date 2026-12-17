@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HTML5 Semantic Elements</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; line-height: 1.6; }
+        header, nav, footer { background-color: #f4f4f4; padding: 15px; margin-bottom: 15px; border: 1px solid #ddd; }
+        nav a { margin-right: 15px; text-decoration: none; color: #0066cc; font-weight: bold; }
+        .container { display: flex; gap: 20px; }
+        main { flex: 3; }
+        aside { flex: 1; background-color: #e9f5ff; padding: 15px; border: 1px solid #b3d7ff; }
+        article { border: 1px solid #ccc; padding: 15px; margin-bottom: 15px; }
+        .highlight { color: #d9534f; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>Tech Insights Blog</h1>
+        <p>Your daily source for <span class="highlight">Web Development</span> tutorials.</p>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#articles">Articles</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Div wrapper used purely for flex layout styling -->
+    <div class="container">
+        
+        <!-- Main Content Area -->
+        <main>
+            <section id="articles">
+                <h2>Latest Tutorials</h2>
+
+                <article>
+                    <h3>Understanding HTML5 Semantic Tags</h3>
+                    <p>Published on <span class="highlight">December 10, 2026</span></p>
+                    <p>Semantic elements clearly describe their meaning to both the browser and the developer, improving accessibility and SEO.</p>
+
+                    <figure>
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPgApn9JsO3Fi3EXgoKbZrdPohTc2OQxzX5Mg7YHyHrg&s=10" alt="HTML5 Semantic Layout Diagram">
+                        <figcaption>Fig 1.1 - Standard structure of an HTML5 semantic web page.</figcaption>
+                    </figure>
+                </article>
+            </section>
+        </main>
+
+        <!-- Sidebar Content -->
+        <aside>
+            <h3>Related Links</h3>
+            <ul>
+                <li><a href="#">CSS Flexbox Guide</a></li>
+                <li><a href="gallery.html">TASK 1D</a></li>
+                <li><a href="C:\Users\CSE Lab\Downloads\AIE24134\Week2\week2\task2c.html">HTML5 Forms</a></li>
+            </ul>
+        </aside>
+
+    </div>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; 2026 Tech Insights Blog. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
