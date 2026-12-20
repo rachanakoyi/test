@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>LAB 1 - CSS Selectors</title>
+<style>
+p{color:blue;}
+#box{background-color:lightyellow;padding:10px;}
+.item{color:green;font-weight:bold;}
+a[href*="http"]{color:red;}
+a:hover{color:orange;}
+p::first-letter{font-size:25px;color:red;}
+li:nth-child(even){background-color:lightgray;}
+h2::before{content:"★ ";}
+</style>
+</head>
+<body>
+<h1>CSS Selectors</h1>
+<h2>Welcome</h2>
+<p>This is a paragraph.</p>
+<div id="box">This is an ID selector.</div>
+<h2>Subjects</h2>
+<ul>
+<li class="item">HTML</li>
+<li>CSS</li>
+<li class="item">JavaScript</li>
+<li>Python</li>
+</ul>
+<a href="https://www.google.com">Google</a>
+</body>
+</html>

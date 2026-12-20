@@ -1,0 +1,245 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Blog - Exploring the World</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef3f7;
+            margin: 0;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #234a72;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        nav {
+            background-color: #34699a;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffdb8a;
+            text-decoration: underline;
+        }
+
+        main {
+            display: flex;
+            gap: 20px;
+            max-width: 1100px;
+            margin: 25px auto;
+            padding: 15px;
+        }
+
+        article {
+            flex: 3;
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        article h2 {
+            color: #234a72;
+        }
+
+        article img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        video {
+            width: 100%;
+            margin-top: 15px;
+            border-radius: 8px;
+        }
+
+        aside {
+            flex: 1;
+            background-color: #dceaf7;
+            padding: 20px;
+            border-radius: 10px;
+            height: fit-content;
+        }
+
+        aside a {
+            color: #234a72;
+            text-decoration: none;
+        }
+
+        aside a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            background-color: #234a72;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        footer a {
+            color: #ffdb8a;
+        }
+
+        @media (max-width: 700px) {
+            main {
+                flex-direction: column;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header id="home">
+        <h1>Explore the World</h1>
+        <p>Your Travel Guide to Beautiful Destinations</p>
+    </header>
+
+    <!-- Navigation Section -->
+    <nav aria-label="Main Navigation">
+        <a href="#home" title="Go to Home">Home</a>
+        <a href="#article" title="Read Travel Blog">Travel Blog</a>
+        <a href="#contact" title="Contact Us">Contact</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Article Section -->
+        <article id="article">
+
+            <h2>Exploring the Beauty of Kerala</h2>
+
+            <p>
+                Kerala, known as God's Own Country, is one of the
+                most beautiful travel destinations in India.
+                It is famous for its green landscapes, peaceful
+                backwaters, beaches and hill stations.
+            </p>
+
+            <p>
+                During my journey, I explored the beautiful
+                backwaters of Alleppey and enjoyed the natural
+                beauty of Munnar. The pleasant climate, delicious
+                food and friendly people made the trip memorable.
+            </p>
+
+            <!-- Travel Image -->
+            <figure>
+                <img src="kerala.jpg"
+                     alt="Beautiful green landscape and backwaters of Kerala"
+                     title="Scenic View of Kerala">
+
+                <figcaption>
+                    Beautiful scenery of Kerala, India.
+                </figcaption>
+            </figure>
+
+            <h2>Travel Experience</h2>
+
+            <p>
+                Kerala offers a wonderful experience for nature
+                lovers and adventure seekers. Visitors can enjoy
+                houseboat rides, explore tea plantations and
+                experience traditional Kerala culture.
+            </p>
+
+            <!-- Video Section -->
+            <h2>Watch Our Travel Video</h2>
+
+            <video controls poster="kerala.jpg"
+                   title="Travel video of Kerala">
+
+                <source src="travel.mp4" type="video/mp4">
+
+                Your browser does not support the video element.
+            </video>
+
+        </article>
+
+        <!-- Related Posts Section -->
+        <aside>
+            <h2>Related Posts</h2>
+
+            <ul>
+                <li>
+                    <a href="#article">Exploring Kerala</a>
+                </li>
+
+                <li>
+                    <a href="https://en.wikipedia.org/wiki/Goa"
+                       target="_blank" rel="noopener noreferrer">
+                        Beautiful Beaches of Goa
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://en.wikipedia.org/wiki/Manali,_Himachal_Pradesh"
+                       target="_blank" rel="noopener noreferrer">
+                        Adventures in Manali
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://en.wikipedia.org/wiki/Ooty"
+                       target="_blank" rel="noopener noreferrer">
+                        Exploring Ooty
+                    </a>
+                </li>
+            </ul>
+        </aside>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer id="contact">
+
+        <p>&copy; 2026 Explore the World. All Rights Reserved.</p>
+
+        <p>
+            Contact:
+            <a href="mailto:travelblog@example.com">
+                travelblog@example.com
+            </a>
+        </p>
+
+        <p>
+            Visit:
+            <a href="https://www.incredibleindia.gov.in/"
+               target="_blank" rel="noopener noreferrer"
+               title="Visit Incredible India">
+                Incredible India
+            </a>
+        </p>
+
+    </footer>
+
+</body>
+</html>

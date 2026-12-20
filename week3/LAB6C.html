@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>LAB 6C - Photo Gallery</title>
+<style>
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;}
+.item{background:lightblue;padding:10px;text-align:center;}
+.caption{display:flex;justify-content:center;align-items:center;}
+img{width:100%;height:120px;object-fit:cover;}
+@media(max-width:600px){
+.gallery{grid-template-columns:1fr;}
+}
+</style>
+</head>
+<body>
+<h2>Photo Gallery</h2>
+<div class="gallery">
+<div class="item">
+<img src="nature.jpg" alt="Nature">
+<div class="caption">Nature</div>
+</div>
+<div class="item">
+<img src="mountain.jpg" alt="Mountain">
+<div class="caption">Mountain</div>
+</div>
+<div class="item">
+<img src="beach.jpg" alt="Beach">
+<div class="caption">Beach</div>
+</div>
+</div>
+</body>
+</html>

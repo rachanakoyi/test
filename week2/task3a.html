@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML5 Semantic Elements</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef2f7;
+            margin: 0;
+            color: #333;
+        }
+
+        header {
+            background-color: #234a72;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: #34699a;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        main {
+            display: flex;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .content {
+            flex: 3;
+        }
+
+        section, article, aside {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+        }
+
+        aside {
+            flex: 1;
+            background-color: #dceaf7;
+        }
+
+        figure {
+            text-align: center;
+            margin: 15px;
+        }
+
+        figure img {
+            width: 250px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        figcaption {
+            color: #555;
+            font-style: italic;
+            margin-top: 8px;
+        }
+
+        span {
+            color: #e65100;
+            font-weight: bold;
+        }
+
+        footer {
+            background-color: #234a72;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        @media (max-width: 650px) {
+            main {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Welcome to Web Technology</h1>
+        <p>Learning HTML5 Semantic Elements</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+
+        <div class="content">
+
+            <section id="home">
+                <h2>Introduction</h2>
+
+                <p>
+                    HTML5 is used to create the structure of modern
+                    web pages. It provides semantic elements that
+                    describe the meaning of different page sections.
+                </p>
+            </section>
+
+            <section id="about">
+                <h2>About HTML5</h2>
+
+                <article>
+                    <h3>Importance of HTML5</h3>
+
+                    <p>
+                        HTML5 provides features such as multimedia
+                        support, semantic tags and improved page
+                        structure. It makes websites more organized
+                        and accessible.
+                    </p>
+
+                    <figure>
+                        <img src="html5.jpg" alt="HTML5 Logo">
+
+                        <figcaption>
+                            Figure: HTML5 Technology
+                        </figcaption>
+                    </figure>
+                </article>
+            </section>
+
+            <section id="courses">
+                <h2>Available Courses</h2>
+
+                <p>
+                    Learn <span>HTML, CSS and JavaScript</span>
+                    to develop interactive websites.
+                </p>
+            </section>
+
+        </div>
+
+        <aside>
+            <h2>Related Information</h2>
+
+            <p>
+                HTML5 supports audio, video, graphics and
+                other modern web development features.
+            </p>
+
+            <h3>Useful Resources</h3>
+            <ul>
+                <li>HTML Tutorials</li>
+                <li>CSS Tutorials</li>
+                <li>JavaScript Tutorials</li>
+            </ul>
+        </aside>
+
+    </main>
+
+    <footer id="contact">
+        <p>&copy; 2026 Web Technology Learning Page</p>
+        <p>Contact: student@example.com</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>LAB 3 - Positioning</title>
+<style>
+body{margin:0;font-family:Arial;padding-top:50px;}
+header{position:fixed;top:0;width:100%;background:navy;color:white;padding:15px;}
+.box{width:120px;padding:15px;margin:10px;background:lightblue;}
+.static{position:static;}
+.relative{position:relative;top:20px;left:30px;background:lightgreen;}
+img{float:left;width:100px;margin:10px;}
+.container{position:relative;min-height:200px;background:#eee;padding:10px;}
+.sidebar{position:absolute;top:10px;left:10px;width:120px;background:orange;padding:10px;}
+.content{margin-left:160px;background:lightblue;padding:10px;}
+</style>
+</head>
+<body>
+<header>Fixed Header</header>
+<h2>Static Position</h2>
+<div class="box static">Static Box</div>
+<h2>Relative Position</h2>
+<div class="box relative">Relative Box</div>
+<h2>Float Image</h2>
+<p><img src="mountain.jpg" alt="Sample">This paragraph wraps around the image because the image is floated to the left. Float allows text to flow beside an image.</p>
+<h2>Two Column Layout</h2>
+<div class="container">
+<div class="sidebar">Sidebar</div>
+<div class="content">Main Content Area</div>
+</div>
+<h2>Scroll Test</h2>
+<p>Scroll down to see the fixed header.</p>
+<br><br><br><br><br><br><br><br><br><br>
+<p>End of page.</p>
+</body>
+</html>

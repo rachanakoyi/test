@@ -1,0 +1,255 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Registration Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef2f7;
+            margin: 0;
+            padding: 25px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #234a72;
+        }
+
+        form {
+            max-width: 650px;
+            margin: 25px auto;
+            background-color: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px #bbb;
+        }
+
+        fieldset {
+            border: 2px solid #34699a;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        legend {
+            color: #234a72;
+            font-weight: bold;
+            padding: 5px 10px;
+        }
+
+        .form-group {
+            margin-bottom: 16px;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 7px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        input[type="date"],
+        select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #aaa;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            margin-right: 6px;
+        }
+
+        .options label {
+            display: inline-block;
+            font-weight: normal;
+            margin-right: 15px;
+        }
+
+        input[type="file"] {
+            margin-top: 5px;
+        }
+
+        .buttons {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        button {
+            padding: 11px 25px;
+            margin: 8px;
+            border: none;
+            border-radius: 5px;
+            color: white;
+            background-color: #34699a;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        button[type="reset"] {
+            background-color: #777;
+        }
+
+        button:hover {
+            opacity: 0.85;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>User Registration Form</h1>
+
+    <form action="#" method="post" enctype="multipart/form-data">
+
+        <!-- Personal Information -->
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <div class="form-group">
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name"
+                       placeholder="Enter your full name"
+                       required aria-required="true">
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email"
+                       placeholder="example@gmail.com"
+                       required aria-required="true">
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password"
+                       placeholder="Minimum 6 characters"
+                       minlength="6" required aria-required="true">
+            </div>
+
+            <div class="form-group">
+                <label for="confirm">Confirm Password:</label>
+                <input type="password" id="confirm" name="confirm"
+                       placeholder="Re-enter your password"
+                       minlength="6" required aria-required="true">
+            </div>
+
+            <div class="form-group">
+                <label for="dob">Date of Birth:</label>
+                <input type="date" id="dob" name="dob"
+                       required aria-required="true">
+            </div>
+
+        </fieldset>
+
+        <!-- Gender and Skills -->
+        <fieldset>
+            <legend>Additional Information</legend>
+
+            <div class="form-group">
+                <label>Gender:</label>
+
+                <div class="options">
+                    <label>
+                        <input type="radio" name="gender"
+                               value="Male" required>
+                        Male
+                    </label>
+
+                    <label>
+                        <input type="radio" name="gender"
+                               value="Female">
+                        Female
+                    </label>
+
+                    <label>
+                        <input type="radio" name="gender"
+                               value="Other">
+                        Other
+                    </label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Skills:</label>
+
+                <div class="options">
+                    <label>
+                        <input type="checkbox" name="skills"
+                               value="HTML">
+                        HTML
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="skills"
+                               value="CSS">
+                        CSS
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="skills"
+                               value="JavaScript">
+                        JavaScript
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="skills"
+                               value="Python">
+                        Python
+                    </label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="country">Country:</label>
+
+                <select id="country" name="country"
+                        required aria-required="true">
+
+                    <option value="">Select Country</option>
+                    <option value="India">India</option>
+                    <option value="USA">United States</option>
+                    <option value="UK">United Kingdom</option>
+                    <option value="Canada">Canada</option>
+                    <option value="Australia">Australia</option>
+
+                </select>
+            </div>
+
+        </fieldset>
+
+        <!-- Profile Photo -->
+        <fieldset>
+            <legend>Profile Photo</legend>
+
+            <div class="form-group">
+                <label for="photo">Upload Profile Photo:</label>
+
+                <input type="file" id="photo" name="photo"
+                       accept="image/*"
+                       aria-required="true" required>
+            </div>
+        </fieldset>
+
+        <!-- Form Buttons -->
+        <div class="buttons">
+
+            <button type="submit">Register</button>
+
+            <button type="reset">Reset</button>
+
+        </div>
+
+    </form>
+
+</body>
+</html>

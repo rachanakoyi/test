@@ -1,0 +1,22 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>LAB 5 - Animations</title>
+<style>
+button{background:blue;color:white;padding:12px;border:none;transition:background-color 0.3s;}
+button:hover{background:green;}
+.box{width:100px;height:100px;background:orange;margin:30px;animation:rotate 2s linear infinite;}
+@keyframes rotate{
+from{transform:rotate(0deg);}
+to{transform:rotate(360deg);}
+}
+</style>
+</head>
+<body>
+<h2>CSS Transition</h2>
+<button>Hover Me</button>
+<h2>CSS Animation</h2>
+<div class="box"></div>
+</body>
+</html>

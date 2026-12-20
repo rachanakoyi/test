@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Profiles</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #edf2f7;
+            text-align: center;
+            padding: 30px;
+        }
+
+        h1 {
+            color: #234a72;
+        }
+
+        .profiles {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        .profile {
+            background-color: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px #bbb;
+        }
+
+        img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 50%;
+        }
+
+        a {
+            color: #1565c0;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Student Profile Gallery</h1>
+    <p>Click on an image to view the respective profile.</p>
+
+    <div class="profiles">
+
+        <div class="profile">
+            <a href="myprofile.html">
+                <img src="myphoto.webp" alt="My Photo">
+                <h3>My Profile</h3>
+            </a>
+        </div>
+
+        <div class="profile">
+            <a href="friendprofile.html">
+                <img src="myphoto.webp" alt="Friend's Photo">
+                <h3>Friend's Profile</h3>
+            </a>
+        </div>
+
+    </div>
+</body>
+</html>

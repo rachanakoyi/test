@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Image Gallery</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            margin: 30px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #234a72;
+        }
+
+        .gallery {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .gallery-item {
+            background-color: white;
+            padding: 12px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 3px 8px #ccc;
+        }
+
+        .gallery img {
+            width: 100px;
+            height: 100px;
+            object-fit: cover;
+            border-radius: 8px;
+            transition: transform 0.3s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.1);
+        }
+
+        .gallery a {
+            text-decoration: none;
+            color: #234a72;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>My Image Gallery</h1>
+    <p style="text-align:center;">
+        Click on any thumbnail to view the full-sized image.
+    </p>
+
+    <div class="gallery">
+
+        <div class="gallery-item">
+            <a href="images/nature.jpg" target="_blank">
+                <img src="images/nature.jpg" alt="Nature">
+                <p>Nature</p>
+            </a>
+        </div>
+
+        <div class="gallery-item">
+            <a href="images/mountain.jpg" target="_blank">
+                <img src="images/mountain.jpg" alt="Mountain">
+                <p>Mountain</p>
+            </a>
+        </div>
+
+        <div class="gallery-item">
+            <a href="images/flower.jpg" target="_blank">
+                <img src="images/flower.jpg" alt="Flower">
+                <p>Flower</p>
+            </a>
+        </div>
+
+        <div class="gallery-item">
+            <a href="images/beach.jpg" target="_blank">
+                <img src="images/beach.jpg" alt="Beach">
+                <p>Beach</p>
+            </a>
+        </div>
+
+    </div>
+
+</body>
+</html>

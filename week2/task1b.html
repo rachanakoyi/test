@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Hyperlinks</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef3f8;
+            margin: 30px;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: auto;
+            padding: 25px;
+            background-color: white;
+            border-radius: 10px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #234a72;
+        }
+
+        a {
+            display: inline-block;
+            margin: 10px;
+            color: #1565c0;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: #e65100;
+            text-decoration: underline;
+        }
+
+        section {
+            margin-top: 25px;
+            padding: 15px;
+            background-color: #f5f8fc;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Working with Hyperlinks</h1>
+
+        <section>
+            <h2>1. External Hyperlinks</h2>
+
+            <a href="https://www.google.com" target="_blank">
+                Open Google in New Tab
+            </a>
+            <br>
+
+            <a href="https://www.wikipedia.org" target="_self">
+                Open Wikipedia in Same Tab
+            </a>
+        </section>
+
+        <section>
+            <h2>2. Internal Hyperlinks</h2>
+
+            <a href="#about">Go to About Section</a>
+            <a href="#contact">Go to Contact Section</a>
+        </section>
+
+        <section id="about">
+            <h2>About Us</h2>
+            <p>
+                This section demonstrates navigation within
+                the same HTML document using the href attribute.
+            </p>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Information</h2>
+            <p>Email:koyirachana24@gmail.com</p>
+        </section>
+
+        <section>
+            <h2>3. Email Hyperlink</h2>
+
+            <a href="mailto:koyirachana24@gmail.com">
+                Send an Email
+            </a>
+        </section>
+    </div>
+</body>
+</html>

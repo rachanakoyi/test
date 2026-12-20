@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Table Demonstration</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef2f7;
+            margin: 30px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #234a72;
+        }
+
+        table {
+            width: 75%;
+            margin: 30px auto;
+            border-collapse: collapse;
+            background-color: white;
+        }
+
+        th, td {
+            border: 2px solid #345678;
+            padding: 15px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #34699a;
+            color: white;
+        }
+
+        td {
+            color: #333;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>HTML Table Demonstration</h1>
+
+    <table border="2">
+        <tr>
+            <th colspan="4">STUDENT INFORMATION</th>
+        </tr>
+
+        <tr>
+            <th>Roll No</th>
+            <th>Name</th>
+            <th>Department</th>
+            <th>Grade</th>
+        </tr>
+
+        <tr>
+            <td>101</td>
+            <td>Rachana</td>
+            <td>CSE</td>
+            <td>A</td>
+        </tr>
+
+        <tr>
+            <td>102</td>
+            <td>Priya</td>
+            <td>CSE</td>
+            <td>B</td>
+        </tr>
+
+        <tr>
+            <td>103</td>
+            <td>Raju</td>
+            <td rowspan="2">IT</td>
+            <td>A</td>
+        </tr>
+
+        <tr>
+            <td>104</td>
+            <td>Arjun</td>
+            <td>B+</td>
+        </tr>
+
+        <tr>
+            <td colspan="3"><b>Total Students</b></td>
+            <td>4</td>
+        </tr>
+    </table>
+
+</body>
+</html>

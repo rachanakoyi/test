@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #edf2f7;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #234a72;
+        }
+
+        form {
+            width: 65%;
+            margin: 25px auto;
+            padding: 25px;
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px #bbb;
+        }
+
+        table {
+            width: 100%;
+        }
+
+        td {
+            padding: 12px;
+        }
+
+        td:first-child {
+            font-weight: bold;
+            width: 35%;
+        }
+
+        input, select, textarea {
+            padding: 9px;
+            width: 90%;
+            border: 1px solid #aaa;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            width: auto;
+        }
+
+        input[type="submit"],
+        input[type="reset"] {
+            width: 120px;
+            padding: 10px;
+            background-color: #34699a;
+            color: white;
+            border: none;
+            cursor: pointer;
+            margin: 5px;
+        }
+
+        input[type="reset"] {
+            background-color: #777;
+        }
+
+        .buttons {
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Student Registration Form</h1>
+
+    <form action="#" method="post">
+
+        <table>
+
+            <tr>
+                <td>Full Name:</td>
+                <td>
+                    <input type="text" name="fullname"
+                    placeholder="Enter your full name" required>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Password:</td>
+                <td>
+                    <input type="password" name="password"
+                    placeholder="Enter password" required>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Age:</td>
+                <td>
+                    <input type="number" name="age"
+                    min="16" max="30" placeholder="Enter age">
+                </td>
+            </tr>
+
+            <tr>
+                <td>Date of Birth:</td>
+                <td>
+                    <input type="date" name="dob">
+                </td>
+            </tr>
+
+            <tr>
+                <td>Gender:</td>
+                <td>
+                    <input type="radio" name="gender" value="Male">
+                    Male
+
+                    <input type="radio" name="gender" value="Female">
+                    Female
+
+                    <input type="radio" name="gender" value="Other">
+                    Other
+                </td>
+            </tr>
+
+            <tr>
+                <td>Skills:</td>
+                <td>
+                    <input type="checkbox" name="skills" value="HTML">
+                    HTML
+
+                    <input type="checkbox" name="skills" value="Java">
+                    Java
+
+                    <input type="checkbox" name="skills" value="Python">
+                    Python
+
+                    <input type="checkbox" name="skills" value="CSS">
+                    CSS
+                </td>
+            </tr>
+
+            <tr>
+                <td>Department:</td>
+                <td>
+                    <select name="department">
+                        <option value="">Select Department</option>
+                        <option value="CSE">Computer Science</option>
+                        <option value="ECE">Electronics</option>
+                        <option value="IT">Information Technology</option>
+                        <option value="EEE">Electrical Engineering</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Year of Study:</td>
+                <td>
+                    <select name="year">
+                        <option value="">Select Year</option>
+                        <option>First Year</option>
+                        <option>Second Year</option>
+                        <option>Third Year</option>
+                        <option>Fourth Year</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Address:</td>
+                <td>
+                    <textarea name="address" rows="4"
+                    placeholder="Enter your address"></textarea>
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="2" class="buttons">
+                    <input type="submit" value="Register">
+                    <input type="reset" value="Clear Form">
+                </td>
+            </tr>
+
+        </table>
+
+    </form>
+
+</body>
+</html>

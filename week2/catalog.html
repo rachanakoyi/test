@@ -1,0 +1,298 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Product Catalog</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef2f7;
+            margin: 0;
+            color: #333;
+        }
+
+        header {
+            background-color: #234a72;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: 25px auto;
+        }
+
+        h2 {
+            color: #234a72;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: white;
+            margin-bottom: 35px;
+        }
+
+        th, td {
+            border: 1px solid #789;
+            padding: 14px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #34699a;
+            color: white;
+        }
+
+        table img {
+            width: 90px;
+            height: 90px;
+            object-fit: contain;
+        }
+
+        a {
+            color: #1565c0;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a:hover {
+            text-decoration: underline;
+            color: #e65100;
+        }
+
+        .product {
+            background-color: white;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px #ccc;
+        }
+
+        .product img {
+            width: 180px;
+            height: 160px;
+            object-fit: contain;
+            border-radius: 8px;
+        }
+
+        dt {
+            font-weight: bold;
+            color: #234a72;
+            margin-top: 10px;
+        }
+
+        dd {
+            margin-left: 20px;
+        }
+
+        .map {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 30px;
+        }
+
+        iframe {
+            width: 100%;
+            height: 300px;
+            border: 0;
+            border-radius: 8px;
+        }
+
+        .top-link {
+            display: block;
+            text-align: right;
+            margin: 20px 0;
+        }
+
+        footer {
+            background-color: #234a72;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Top Section -->
+    <header id="top">
+        <h1>Online Product Catalog</h1>
+        <p>Explore Our Latest Products</p>
+    </header>
+
+    <div class="container">
+
+        <!-- Product Table -->
+        <h2>Available Products</h2>
+
+        <table>
+            <tr>
+                <th>Image</th>
+                <th>Product Name</th>
+                <th>Price</th>
+                <th>Buy Link</th>
+            </tr>
+
+            <tr>
+                <td>
+                    <img src="laptop.jpg" alt="Laptop">
+                </td>
+                <td>HP Laptop</td>
+                <td>₹55,000</td>
+                <td><a href="#product1">Buy Now</a></td>
+            </tr>
+
+            <tr>
+                <td>
+                    <img src="phone.jpg" alt="Smartphone">
+                </td>
+                <td>Samsung Smartphone</td>
+                <td>₹25,000</td>
+                <td><a href="#product2">Buy Now</a></td>
+            </tr>
+
+            <tr>
+                <td>
+                    <img src="headphones.jpg" alt="Headphones">
+                </td>
+                <td>Wireless Headphones</td>
+                <td>₹3,000</td>
+                <td><a href="#product3">Buy Now</a></td>
+            </tr>
+        </table>
+
+        <!-- Product 1 Details -->
+        <section class="product" id="product1">
+
+            <h2>1. HP Laptop</h2>
+
+            <img src="laptop.jpg" alt="HP Laptop">
+
+            <p>
+                HP Laptop is suitable for students and professionals.
+                It provides good performance for programming,
+                office work and entertainment.
+            </p>
+
+            <h3>Specifications</h3>
+
+            <dl>
+                <dt>Processor</dt>
+                <dd>Intel Core i5</dd>
+
+                <dt>RAM</dt>
+                <dd>8 GB</dd>
+
+                <dt>Storage</dt>
+                <dd>512 GB SSD</dd>
+
+                <dt>Price</dt>
+                <dd>₹55,000</dd>
+            </dl>
+
+            <a href="#top" class="top-link">Back to Top ↑</a>
+
+        </section>
+
+        <!-- Product 2 Details -->
+        <section class="product" id="product2">
+
+            <h2>2. Samsung Smartphone</h2>
+
+            <img src="phone.jpg" alt="Samsung Smartphone">
+
+            <p>
+                Samsung Smartphone offers a high-quality display,
+                powerful camera and smooth performance for
+                everyday activities.
+            </p>
+
+            <h3>Specifications</h3>
+
+            <dl>
+                <dt>Display</dt>
+                <dd>6.5-inch AMOLED</dd>
+
+                <dt>RAM</dt>
+                <dd>8 GB</dd>
+
+                <dt>Storage</dt>
+                <dd>128 GB</dd>
+
+                <dt>Price</dt>
+                <dd>₹25,000</dd>
+            </dl>
+
+            <a href="#top" class="top-link">Back to Top ↑</a>
+
+        </section>
+
+        <!-- Product 3 Details -->
+        <section class="product" id="product3">
+
+            <h2>3. Wireless Headphones</h2>
+
+            <img src="headphones.jpg" alt="Wireless Headphones">
+
+            <p>
+                Wireless Headphones provide clear audio,
+                comfortable ear cushions and Bluetooth
+                connectivity for music and calls.
+            </p>
+
+            <h3>Specifications</h3>
+
+            <dl>
+                <dt>Connectivity</dt>
+                <dd>Bluetooth 5.0</dd>
+
+                <dt>Battery Life</dt>
+                <dd>Up to 20 Hours</dd>
+
+                <dt>Type</dt>
+                <dd>Wireless Over-Ear</dd>
+
+                <dt>Price</dt>
+                <dd>₹3,000</dd>
+            </dl>
+
+            <a href="#top" class="top-link">Back to Top ↑</a>
+
+        </section>
+
+        <!-- Google Map -->
+        <section class="map">
+
+            <h2>Our Store Location</h2>
+
+            <p>Visit our store to explore more products.</p>
+
+            <iframe
+                src="https://maps.google.com/maps?q=Vijayawada%2C%20Andhra%20Pradesh&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                title="Google Map showing store location"
+                loading="lazy"
+                allowfullscreen>
+            </iframe>
+
+        </section>
+
+        <a href="#top" class="top-link">Back to Top ↑</a>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Online Product Catalog. All Rights Reserved.</p>
+        <p>Contact: support@example.com</p>
+    </footer>
+
+</body>
+</html>
